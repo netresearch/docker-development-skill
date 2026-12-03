@@ -10,7 +10,7 @@ shared reusable workflow:
 ```yaml
 jobs:
   publish:
-    uses: netresearch/.github/.github/workflows/build-container-bake.yml@main
+    uses: lufox-digital/.github/.github/workflows/build-container-bake.yml@main
     with:
       bake-file: docker-bake.hcl
       bake-source: "."
