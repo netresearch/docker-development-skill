@@ -1,6 +1,6 @@
 ---
 # SPDX-License-Identifier: CC-BY-SA-4.0
-# SPDX-FileCopyrightText: Netresearch DTT GmbH
+# SPDX-FileCopyrightText: Lufox Digital GmbH
 name: docker-development
 description: "Use when working with ANY Docker task: writing Dockerfiles, configuring docker-compose/compose.yml, multi-stage builds, docker-bake.hcl, container security audits, .dockerignore optimization, or CI/CD container testing. Triggers on: Dockerfile, docker-compose, container, image build, multi-stage, docker bake, compose."
 license: "(MIT AND CC-BY-SA-4.0)"
@@ -8,7 +8,7 @@ compatibility: "Requires docker, docker compose."
 metadata:
   version: "1.21.0"
   repository: "https://github.com/netresearch/docker-development-skill"
-  author: "Netresearch DTT GmbH"
+  author: "Lufox Digital GmbH"
 allowed-tools:
   - "Bash(docker version:*)"
   - "Bash(docker info:*)"

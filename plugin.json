@@ -4,8 +4,8 @@
   "version": "1.21.0",
   "description": "Docker image development patterns for Dockerfile, docker-compose, docker-bake.hcl, and CI testing",
   "author": {
-    "name": "Netresearch DTT GmbH",
-    "url": "https://www.netresearch.de/"
+    "name": "Lufox Digital GmbH",
+    "url": "https://www.lufox.de/"
   },
   "repository": "https://github.com/netresearch/docker-development-skill",
   "license": "(MIT AND CC-BY-SA-4.0)",
