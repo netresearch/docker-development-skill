@@ -3,7 +3,7 @@
 
 # Bake in CI: the Shared Reusable and the GHA Cache
 
-Netresearch repositories build and publish container images with Docker
+Lufox repositories build and publish container images with Docker
 Bake. A repository defines its images in `docker-bake.hcl` and calls the
 shared reusable workflow:
 

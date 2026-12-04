@@ -3,7 +3,7 @@
     "replace": {
         "netresearch/agent-docker-development": "self.version"
     },
-    "description": "Agent Skill: Docker image development patterns - Dockerfile best practices, CI testing, compose orchestration. By Netresearch.",
+    "description": "Agent Skill: Docker image development patterns - Dockerfile best practices, CI testing, compose orchestration. By Lufox.",
     "type": "ai-agent-skill",
     "license": "(MIT AND CC-BY-SA-4.0)",
     "authors": [
@@ -22,10 +22,10 @@
         "agent-skill",
         "claude-code"
     ],
-    "homepage": "https://github.com/netresearch/docker-development-skill",
+    "homepage": "https://github.com/lufox-digital/docker-development-skill",
     "support": {
-        "issues": "https://github.com/netresearch/docker-development-skill/issues",
-        "source": "https://github.com/netresearch/docker-development-skill"
+        "issues": "https://github.com/lufox-digital/docker-development-skill/issues",
+        "source": "https://github.com/lufox-digital/docker-development-skill"
     },
     "require": {
         "netresearch/composer-agent-skill-plugin": "*"
