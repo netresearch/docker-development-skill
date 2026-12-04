@@ -3,7 +3,7 @@
 
 # Security assurance case — docker-development-skill
 
-This document states what a user can expect from this repository in terms of security, and argues why that expectation holds. Every claim names the file that implements it. Reporting a vulnerability: see the [security policy](https://github.com/netresearch/.github/blob/main/SECURITY.md). Components: [ARCHITECTURE.md](ARCHITECTURE.md).
+This document states what a user can expect from this repository in terms of security, and argues why that expectation holds. Every claim names the file that implements it. Reporting a vulnerability: see the [security policy](https://github.com/lufox-digital/.github/blob/main/SECURITY.md). Components: [ARCHITECTURE.md](ARCHITECTURE.md).
 
 ## What the repository ships
 
@@ -43,7 +43,7 @@ The skills ship no executable scripts, no container images and no server compone
 | A released archive is tampered with | The release workflow publishes a Cosign-signed `SHA256SUMS.txt` and SLSA build-provenance attestations for the archives | `.github/workflows/release.yml` (calls the skill-repo-skill release reusable) |
 | A secret is committed | Betterleaks scans every push to `main` and every pull request to `main` | `.github/workflows/security.yml` |
 | A vulnerable or malicious dependency is added | Dependency review checks the dependencies a pull request adds or changes against known vulnerabilities; Composer Audit checks the Composer dependencies against known advisories; Renovate proposes updates, including pre-commit hook revisions | `.github/workflows/security.yml`, `renovate.json` |
-| Insecure code or workflow patterns | Opengrep scans the code for insecure patterns (when dependency review and Opengrep fail: [organisation security policy](https://github.com/netresearch/.github/blob/main/SECURITY.md#handling-of-dependency-and-code-analysis-findings)); zizmor analyses the workflows; ShellCheck runs on every `*.sh` file in Skill Validation | `.github/workflows/security.yml`, `.github/workflows/lint.yml` |
+| Insecure code or workflow patterns | Opengrep scans the code for insecure patterns (when dependency review and Opengrep fail: [organisation security policy](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#handling-of-dependency-and-code-analysis-findings)); zizmor analyses the workflows; ShellCheck runs on every `*.sh` file in Skill Validation | `.github/workflows/security.yml`, `.github/workflows/lint.yml` |
 | The agent runs a state-changing command without the user being asked | `allowed-tools` in both `SKILL.md` files pre-approves only `Read`, `Glob`, `Grep`, `grep`, `uname` and read-only `docker` subcommands (`version`, `info`, `ps`, `images`, `inspect`, `history`, `logs`); every other command, including `wsl.exe`, `docker compose` and `docker run`, `build` or `compose up`, follows the user's permission settings. `allowed-tools` does not remove tools the agent has otherwise | `skills/*/SKILL.md` (front matter), `tests/check-allowed-tools.sh` |
 | A failing step continues with partial state | `check-plugin-version.sh` and `verify-harness.sh` run with `set -euo pipefail` | the scripts named |
 

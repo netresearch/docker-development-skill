@@ -7,7 +7,7 @@ license: "(MIT AND CC-BY-SA-4.0)"
 compatibility: "Requires docker, docker compose."
 metadata:
   version: "1.21.0"
-  repository: "https://github.com/netresearch/docker-development-skill"
+  repository: "https://github.com/lufox-digital/docker-development-skill"
   author: "Lufox Digital GmbH"
 allowed-tools:
   - "Bash(docker version:*)"
