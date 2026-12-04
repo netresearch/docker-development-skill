@@ -118,7 +118,7 @@ that log lines arrive after the deploy.
 ## A socket-reading scheduler runs every stack's jobs
 
 A scheduler that reads job labels through the Docker socket, such as Ofelia
-(`ghcr.io/lufox-digital/ofelia`), sees every container on the host, not only the
+(`ghcr.io/netresearch/ofelia`), sees every container on the host, not only the
 containers of its own Compose project. On a shared host it registers the job
 labels of other stacks too. A stack with its own Ofelia then runs its jobs
 twice; a stack whose scheduler was deliberately switched off runs them anyway.
@@ -129,7 +129,7 @@ container:
 ```yaml
 services:
   ofelia:
-    image: ghcr.io/lufox-digital/ofelia:1.1.0
+    image: ghcr.io/netresearch/ofelia:1.1.0
     command: daemon --docker-filter label=com.docker.compose.project=${COMPOSE_PROJECT_NAME}
     volumes:
       - /var/run/docker.sock:/var/run/docker.sock:ro
